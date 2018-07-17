@@ -74,6 +74,4 @@ You can see some examples over [here](https://github.com/jdmac020/GradeTrackerAp
                 course.CurrentPointsGrade = courseResult.GradeToDateRaw;
                 course.FinalPointsGrade = courseResult.GradeOverallRaw;
             }
-
-            
-}
+     }
